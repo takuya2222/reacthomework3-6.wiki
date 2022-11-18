@@ -36,4 +36,9 @@ otherUserはDashboardで設定するが、TransferModalで使う。
 setOtherUserを使うのはDashboard。setOtherUserをpropsで渡す必要はない？
 
 
+このsetBalanceはpropsでTransferModal.jsに渡さなくても、自動的に
+TransferModal.jsのbalanceも更新される
+こちらもその認識で問題ございません。
+setBalanceはDashbojrd.jsの中で使用して、変更された値であるbalanceのみをTransferModalに渡します。
+
 ◎投げ銭機能に必要な要素
